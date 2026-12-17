@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# React / Node
+node_modules/
+dist/
+
+# Secrets & settings
+.env
+
+# Vector database (rebuilt automatically)
+backend/chroma_db/
+
+# System files
+.DS_Store
+Thumbs.db
